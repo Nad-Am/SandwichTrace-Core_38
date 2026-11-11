@@ -1,6 +1,6 @@
 # 3. SCOPE_AND_BOUNDARIES.md —— 范围与边界控制
 
-> [English](../en/03_SCOPE_AND_BOUNDARIES.md) | **????**
+> [English](../en/03_SCOPE_AND_BOUNDARIES.md) | **简体中文**
 
 ## 3.1 当前 MVP 范围
 

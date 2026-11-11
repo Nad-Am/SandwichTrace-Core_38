@@ -1,6 +1,6 @@
 # 2. ARCHITECTURE.md —— 架构设计
 
-> [English](../en/02_ARCHITECTURE.md) | **????**
+> [English](../en/02_ARCHITECTURE.md) | **简体中文**
 
 ## 2.1 架构定位
 

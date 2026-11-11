@@ -1,6 +1,6 @@
 # 4. DATA_CONTRACTS.md —— 数据契约
 
-> [English](../en/04_DATA_CONTRACTS.md) | **????**
+> [English](../en/04_DATA_CONTRACTS.md) | **简体中文**
 
 ## 4.1 Fixture 结构
 

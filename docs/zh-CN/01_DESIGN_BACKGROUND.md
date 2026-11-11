@@ -1,6 +1,6 @@
 # 1. DESIGN_BACKGROUND.md —— 设计背景
 
-> [English](../en/01_DESIGN_BACKGROUND.md) | **????**
+> [English](../en/01_DESIGN_BACKGROUND.md) | **简体中文**
 
 ## 1.1 项目背景
 
